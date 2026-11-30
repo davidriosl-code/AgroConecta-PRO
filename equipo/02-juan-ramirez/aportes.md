@@ -4,3 +4,7 @@ GitHub: Juan-Manuel-coder
 
 ## Area de trabajo
 Administracion y seguridad de AgroConecta.
+
+- Incorporacion del panel administrativo.
+- Diseño del menu lateral y resumen de operaciones.
+- Distribucion de indicadores y modulos de gestion.
