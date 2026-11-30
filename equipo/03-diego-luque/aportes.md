@@ -32,3 +32,10 @@ Panel del agricultor, inventario y logistica de entregas.
 - Incorporacion de pruebas automatizadas de logistica.
 - Validacion de las operaciones de pedidos.
 - Comprobacion de las funcionalidades de entrega.
+
+## Revision final
+
+- Verificacion del modulo del agricultor.
+- Comprobacion de la gestion logistica.
+- Validacion de pedidos y condiciones de entrega.
+- Pruebas automatizadas superadas.
