@@ -16,3 +16,7 @@ Panel del agricultor, inventario y logistica de entregas.
 - Incorporacion de la interfaz de gestion logistica.
 - Integracion de la cobertura por distritos.
 - Configuracion visual de disponibilidad y condiciones de entrega.
+
+- Incorporacion de la interfaz de gestion de pedidos.
+- Integracion del seguimiento de entregas.
+- Incorporacion del procesamiento de la agenda comercial.
