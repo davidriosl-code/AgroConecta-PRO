@@ -19,3 +19,6 @@ Administracion y seguridad de AgroConecta.
 - Integracion de los servicios de gestion comercial.
 - Incorporacion de las rutas de auditoria y notificaciones.
 - Conexion de los servicios de reportes administrativos.
+
+- Incorporacion de datos de prueba para los modulos administrativos.
+- Preparacion de ejemplos para comprobar auditoria, grupos y notificaciones.
