@@ -24,3 +24,7 @@ Panel del agricultor, inventario y logistica de entregas.
 - Incorporacion del espacio de trabajo comercial.
 - Integracion de componentes de gestion de operaciones.
 - Estilos de las herramientas comerciales compartidas.
+
+- Incorporacion de datos de demostracion agricola.
+- Preparacion del catalogo de productos e inventario.
+- Configuracion de escenarios logisticos de prueba.
