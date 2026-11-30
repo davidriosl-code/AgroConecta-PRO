@@ -39,3 +39,7 @@ GitHub: davidriosl-code
 - Comprobacion de las consultas ORM.
 - Pruebas de las relaciones de la base de datos.
 - Validacion de CORS y peticiones del frontend.
+
+- Preparacion de los scripts de instalacion y arranque.
+- Configuracion del entorno de produccion.
+- Configuracion de las variables de entorno del frontend.
