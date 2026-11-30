@@ -20,3 +20,7 @@ GitHub: davidriosl-code
 - Incorporacion de los serializadores de productos y pedidos.
 - Servicios REST para consultar, crear, actualizar y eliminar registros.
 - Validacion de datos y respuestas HTTP.
+
+- Configuracion del frontend con React y Vite.
+- Incorporacion de Tailwind CSS.
+- Configuracion de las dependencias del cliente web.
