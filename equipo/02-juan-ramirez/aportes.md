@@ -22,3 +22,10 @@ Administracion y seguridad de AgroConecta.
 
 - Incorporacion de datos de prueba para los modulos administrativos.
 - Preparacion de ejemplos para comprobar auditoria, grupos y notificaciones.
+
+## Revision final
+
+- Comprobacion del administrador personalizado.
+- Revision de los modelos registrados en Django Admin.
+- Pruebas de acceso y permisos superadas.
+- Revision de la integracion con el backend.
