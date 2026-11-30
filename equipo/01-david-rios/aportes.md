@@ -43,3 +43,7 @@ GitHub: davidriosl-code
 - Preparacion de los scripts de instalacion y arranque.
 - Configuracion del entorno de produccion.
 - Configuracion de las variables de entorno del frontend.
+
+- Preparacion del sistema para entornos de produccion.
+- Configuracion de PostgreSQL mediante variables de entorno.
+- Integracion de los servicios del backend y frontend.

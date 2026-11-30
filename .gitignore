@@ -35,3 +35,6 @@ QA_RESPONSIVE_*/
 AGROCONECTA_*.ps1
 REPARAR_AGROCONECTA*.ps1
 ACTUALIZAR_*.ps1
+
+# Configuracion de despliegue anterior
+/render.yaml
