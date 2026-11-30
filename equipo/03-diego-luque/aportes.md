@@ -28,3 +28,7 @@ Panel del agricultor, inventario y logistica de entregas.
 - Incorporacion de datos de demostracion agricola.
 - Preparacion del catalogo de productos e inventario.
 - Configuracion de escenarios logisticos de prueba.
+
+- Incorporacion de pruebas automatizadas de logistica.
+- Validacion de las operaciones de pedidos.
+- Comprobacion de las funcionalidades de entrega.
