@@ -25,8 +25,9 @@ function RutaProtegida({
     
     
     </main>;
-  if (!user) return <Navigate to={`/login?rol=${rol}`} replace />;
-  if (roleOf(user) !== rol) return <Navigate to={panelFor(user) === '/login' ? '/' : panelFor(user)} replace />;
+  // Sin sesión: todo pasa primero por el login. Sin "rol": basta con estar logueado.
+  if (!user) return <Navigate to={rol ? `/login?rol=${rol}` : '/login'} replace />;
+  if (rol && roleOf(user) !== rol) return <Navigate to={panelFor(user) === '/login' ? '/' : panelFor(user)} replace />;
   return children;
 }
 export default function App() {
@@ -48,7 +49,7 @@ export default function App() {
           <Routes>
             
             
-            <Route path="/" element={<Catalogo />} />
+            <Route path="/" element={<RutaProtegida><Catalogo /></RutaProtegida>} />
             
             
             <Route path="/login" element={<Login />} />
