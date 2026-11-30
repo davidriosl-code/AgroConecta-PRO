@@ -15,3 +15,7 @@ Administracion y seguridad de AgroConecta.
 - Incorporacion de los modelos al administrador de Django.
 - Personalizacion de columnas, filtros y busquedas.
 - Organizacion de los registros administrativos.
+
+- Integracion de los servicios de gestion comercial.
+- Incorporacion de las rutas de auditoria y notificaciones.
+- Conexion de los servicios de reportes administrativos.
