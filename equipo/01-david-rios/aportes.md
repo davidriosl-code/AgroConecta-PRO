@@ -24,3 +24,8 @@ GitHub: davidriosl-code
 - Configuracion del frontend con React y Vite.
 - Incorporacion de Tailwind CSS.
 - Configuracion de las dependencias del cliente web.
+
+- Conexion del frontend con la API de Django mediante Axios.
+- Manejo de sesiones y autenticacion por token.
+- Control de roles desde React.
+- Manejo de mensajes de carga, exito y error.
