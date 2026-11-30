@@ -34,3 +34,8 @@ GitHub: davidriosl-code
 - Restriccion de origenes autorizados mediante CORS.
 - Optimizacion de consultas con select_related y prefetch_related.
 - Organizacion de las rutas principales de la API.
+
+- Pruebas de autenticacion y seguridad.
+- Comprobacion de las consultas ORM.
+- Pruebas de las relaciones de la base de datos.
+- Validacion de CORS y peticiones del frontend.
