@@ -20,3 +20,7 @@ Panel del agricultor, inventario y logistica de entregas.
 - Incorporacion de la interfaz de gestion de pedidos.
 - Integracion del seguimiento de entregas.
 - Incorporacion del procesamiento de la agenda comercial.
+
+- Incorporacion del espacio de trabajo comercial.
+- Integracion de componentes de gestion de operaciones.
+- Estilos de las herramientas comerciales compartidas.
