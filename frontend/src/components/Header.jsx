@@ -29,7 +29,8 @@ export default function Header() {
         </Link>
         
         
-        <nav aria-label="Principal" className="brand-nav">
+        {/* El menú solo se muestra con sesión iniciada (el catálogo requiere login) */}
+        {user && <nav aria-label="Principal" className="brand-nav">
           
           
           <Link to="/">Inicio</Link>
@@ -48,9 +49,9 @@ export default function Header() {
           
           
           </Link>)}
-        
-        
-        </nav>
+
+
+        </nav>}
         
         
         <div className="brand-access">
