@@ -29,3 +29,8 @@ GitHub: davidriosl-code
 - Manejo de sesiones y autenticacion por token.
 - Control de roles desde React.
 - Manejo de mensajes de carga, exito y error.
+
+- Configuracion general de Django.
+- Restriccion de origenes autorizados mediante CORS.
+- Optimizacion de consultas con select_related y prefetch_related.
+- Organizacion de las rutas principales de la API.
