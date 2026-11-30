@@ -16,3 +16,7 @@ GitHub: davidriosl-code
 - Validacion y seguridad de contrasenas con Django.
 - Autenticacion mediante tokens.
 - Permisos para agricultores y restaurantes.
+
+- Incorporacion de los serializadores de productos y pedidos.
+- Servicios REST para consultar, crear, actualizar y eliminar registros.
+- Validacion de datos y respuestas HTTP.
